@@ -63,6 +63,6 @@
     "zod": "3.23.8"
   },
   "peerDependencies": {
-    "n8n-workflow": "1.48.0"
+    "n8n-workflow": "1.120.9"
   }
 }
