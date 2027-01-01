@@ -49,6 +49,34 @@
     "@langchain/core": "^0.3.7",
     "@langchain/textsplitters": "0.1.0"
   },
+  "overrides": {
+    "axios": "1.16.0",
+    "brace-expansion@1": "1.1.18",
+    "brace-expansion@2": "2.1.5",
+    "form-data": "4.0.4",
+    "js-yaml": "4.3.2",
+    "jws": "3.2.3",
+    "minimatch@9": "9.0.6",
+    "picomatch": "2.3.2",
+    "@playwright/test": "1.55.1",
+    "playwright": "1.55.1",
+    "playwright-core": "1.55.1"
+  },
+  "pnpm": {
+    "overrides": {
+      "axios": "1.16.0",
+      "brace-expansion@1": "1.1.18",
+      "brace-expansion@2": "2.1.5",
+      "form-data": "4.0.4",
+      "js-yaml": "4.3.2",
+      "jws": "3.2.3",
+      "minimatch@9": "9.0.6",
+      "picomatch": "2.3.2",
+      "@playwright/test": "1.55.1",
+      "playwright": "1.55.1",
+      "playwright-core": "1.55.1"
+    }
+  },
   "devDependencies": {
     "@types/lodash": "^4.17.10",
     "@typescript-eslint/parser": "^7.15.0",
